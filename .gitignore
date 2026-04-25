@@ -1,0 +1,130 @@
+# ============================================
+# DEPENDENCIAS
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================
+# ARCHIVOS DE ENTORNO (NUNCA SUBIR)
+# ============================================
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+.env.staging
+.env.example
+!.env.example
+
+# ============================================
+# DIRECTORIOS DE COMPILACIÓN
+# ============================================
+dist/
+build/
+.next/
+out/
+.cache/
+.parcel-cache/
+.vite/
+
+# ============================================
+# ARCHIVOS DE LOGS
+# ============================================
+logs/
+*.log
+log.txt
+npm-debug.log
+yarn-error.log
+
+# ============================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+$RECYCLE.BIN/
+
+# ============================================
+# EDITORES Y IDE
+# ============================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# ============================================
+# ARCHIVOS DE TESTS
+# ============================================
+coverage/
+.nyc_output/
+*.test.js
+*.spec.js
+__tests__/
+*.test.ts
+*.spec.ts
+
+# ============================================
+# ARCHIVOS DE RESPALDO
+# ============================================
+*.backup
+*.bak
+*.old
+*.orig
+
+# ============================================
+# ARCHIVOS DE COMPRESIÓN
+# ============================================
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
+
+# ============================================
+# DEPLOYMENT
+# ============================================
+.vercel/
+.netlify/
+.heroku/
+.cache/
+
+# ============================================
+# ARCHIVOS DE MÉTRICAS
+# ============================================
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# ============================================
+# ARCHIVOS DE DEPENDENCIAS
+# ============================================
+*.log
+*.lock
+*.tmp
+
+# ============================================
+# ARCHIVOS DE CONFIGURACIÓN LOCAL
+# ============================================
+.env.local
+.env.*.local
+*.local
